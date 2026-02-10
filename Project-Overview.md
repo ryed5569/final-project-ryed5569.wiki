@@ -1,6 +1,9 @@
 ## Overview
 This project is the culmination of previously course work and lessons. Using real hardware platform this projects aims to combine concepts learned in coursework applied to a real world project that might be implemented in a work environment. In this case a very basic Environmental Conditions Sensor System will be developed using a RaspberryPi4 board and a pH Probe Sensor interface which will take pH data, digitize it via an AFE/I2C ADC and present ADC values representing the pH of the Environment the system is monitoring. This data will then be analyzed and presented via a webserver, mimicking remote data acquisition, presentation and deployment.
 
+<img width="752" height="512" alt="final_project_overview" src="https://github.com/user-attachments/assets/32061ccd-55f2-431c-a45f-d11fbceeb8e3" />
+
+
 ## Target Build System
 Target build platform is Buildroot.
 
