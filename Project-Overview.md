@@ -32,5 +32,10 @@ AESD code will be hosted in in a repository at [https://github.com/cu-ecen-aeld/
 ## Team project members:
 Ryan Edwards
 
+## Hardware Connected up
+RPi4 and MinipH connected and running Daemon.
+<img width="1626" height="1297" alt="RPi4_connected-MinipH_rs" src="https://github.com/user-attachments/assets/8e577583-44b0-43d9-9da2-5da3a6051bdf" />
+
+
 ## Schedule Page
 [Schedule Page](https://github.com/users/ryed5569/projects/1/views/1?visibleFields=%5B%22Title%22%2C%22Assignees%22%2C%22Status%22%2C257466256%5D&groupedBy%5BcolumnId%5D=257466256)
